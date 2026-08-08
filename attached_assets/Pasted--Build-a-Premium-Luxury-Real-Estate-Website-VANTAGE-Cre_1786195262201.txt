@@ -1,0 +1,850 @@
+# Build a Premium Luxury Real Estate Website — "VANTAGE"
+
+Create a stunning, production-quality luxury real estate website called **VANTAGE**.
+
+The website should feel like a **$20,000 premium real-estate agency website**, not a generic template. It must be visually impressive enough to use as a **freelancing portfolio demo** and should immediately communicate luxury, trust, exclusivity, and modern technology.
+
+## 1. Brand
+
+Brand name: **VANTAGE**
+
+Tagline:
+**"Property, From A Higher Perspective."**
+
+Business:
+Luxury real estate agency specializing in premium apartments, villas, penthouses, and investment properties.
+
+Target audience:
+
+* Luxury home buyers
+* Investors
+* NRI clients
+* High-income professionals
+* People looking for premium properties
+
+Visual personality:
+
+* Sophisticated
+* Minimal
+* Cinematic
+* Architectural
+* Premium
+* Modern
+* Confident
+
+Do NOT make it look like a typical real-estate template.
+
+---
+
+# 2. Visual Design
+
+Use a sophisticated dark luxury theme.
+
+Primary background:
+Near-black / charcoal
+
+Accent:
+Warm champagne / subtle gold
+
+Secondary:
+Off-white / ivory
+
+Use lots of whitespace and strong visual hierarchy.
+
+Typography should feel editorial and architectural.
+
+Use a combination similar to:
+
+* Elegant serif font for large headlines
+* Modern sans-serif for UI/body text
+
+Use smooth rounded corners, subtle borders, glass effects where appropriate, and high-quality imagery.
+
+Avoid excessive gold effects. The luxury feeling should come from spacing, typography, photography, animation, and composition.
+
+---
+
+# 3. HERO SECTION
+
+Create a full-screen cinematic hero section.
+
+Background:
+A stunning luxury modern villa/penthouse image.
+
+Add a subtle dark gradient overlay.
+
+Hero content:
+
+SMALL LABEL:
+PRIVATE PROPERTY COLLECTION
+
+MAIN HEADING:
+
+"Live Above
+The Ordinary."
+
+Supporting text:
+
+"Exceptional residences, architectural masterpieces, and private spaces curated for those who expect more."
+
+Buttons:
+
+"Explore Properties →"
+
+"Book Private Viewing"
+
+Add a small scroll indicator at the bottom:
+
+SCROLL TO EXPLORE
+↓
+
+## Hero animation
+
+On page load:
+
+1. Background image slowly zooms from 105% to 100%.
+2. Dark overlay fades in.
+3. Small label slides upward.
+4. Main heading reveals line-by-line.
+5. Description fades upward.
+6. Buttons appear with a slight delay.
+7. Scroll indicator continuously pulses.
+
+Keep animations smooth and elegant.
+
+Do NOT use cheesy bouncing animations.
+
+---
+
+# 4. FLOATING NAVBAR
+
+Create a premium transparent navbar.
+
+Left:
+VANTAGE
+
+Center/right:
+
+Properties
+Collections
+Experience
+About
+Contact
+
+Right:
+"Private Viewing ↗"
+
+Navbar should initially be transparent over the hero.
+
+When scrolling:
+
+* navbar becomes slightly blurred
+* background becomes dark translucent glass
+* subtle border appears
+* smooth transition
+
+Navbar should remain sticky.
+
+---
+
+# 5. FEATURED PROPERTIES
+
+Create a section titled:
+
+"Exceptional Places.
+Extraordinary Living."
+
+Subtitle:
+
+"A private collection of residences selected for architecture, location, and lasting value."
+
+Create large property cards.
+
+At least 6 properties:
+
+1. THE AURELIA
+   Location: Indiranagar, Bengaluru
+   Type: Penthouse
+   Price: ₹8.4 Cr
+   Area: 3,850 sq.ft.
+
+2. SKYLINE 27
+   Location: Koramangala, Bengaluru
+   Type: Luxury Apartment
+   Price: ₹5.8 Cr
+   Area: 2,900 sq.ft.
+
+3. CASA VERDE
+   Location: Whitefield, Bengaluru
+   Type: Private Villa
+   Price: ₹7.2 Cr
+   Area: 4,200 sq.ft.
+
+4. THE MONARCH
+   Location: Mumbai
+   Type: Sea View Residence
+   Price: ₹12.5 Cr
+   Area: 4,800 sq.ft.
+
+5. IVORY HOUSE
+   Location: Hyderabad
+   Type: Designer Villa
+   Price: ₹6.9 Cr
+   Area: 3,950 sq.ft.
+
+6. THE OBSERVATORY
+   Location: Dubai
+   Type: Sky Residence
+   Price: AED 8.5M
+   Area: 5,100 sq.ft.
+
+## Property cards
+
+Each card should include:
+
+* Large property image
+* Property name
+* Location
+* Property type
+* Price
+* Area
+* Bedrooms
+* Bathrooms
+* "View Property" button
+
+Hover animation:
+
+* Image slowly zooms
+* Card slightly rises
+* Overlay appears
+* Arrow icon moves diagonally
+* Property information smoothly transitions
+
+Make the first property larger than the others to create an editorial layout.
+
+---
+
+# 6. PROPERTY FILTER EXPERIENCE
+
+Create an elegant interactive property discovery section.
+
+Filters:
+
+Location
+Property Type
+Price Range
+Bedrooms
+
+Buttons:
+
+ALL
+APARTMENTS
+VILLAS
+PENTHOUSES
+
+When filters are changed, property cards should update dynamically.
+
+Add smooth filtering animations.
+
+Do NOT reload the page.
+
+---
+
+# 7. CINEMATIC PROPERTY SHOWCASE
+
+Create a full-width cinematic section.
+
+Use a stunning luxury interior image.
+
+Overlay:
+
+"Architecture
+That Changes
+How You Live."
+
+Add a small paragraph about thoughtful architecture.
+
+Add:
+
+01 — Architecture
+02 — Location
+03 — Experience
+
+Create an animated vertical progress indicator.
+
+As the user scrolls through the section, the image should subtly transition.
+
+---
+
+# 8. FEATURED PROPERTY DETAIL
+
+Create a premium property showcase for:
+
+THE AURELIA
+
+Show:
+
+PRIVATE RESIDENCE
+INDIRANAGAR · BENGALURU
+
+"Designed for the rare moments that deserve to last."
+
+Large image gallery.
+
+Include:
+
+3,850 SQ.FT.
+4 BEDROOMS
+5 BATHROOMS
+PRIVATE TERRACE
+SMART HOME
+2 PARKING
+
+Add a "Request Private Tour" button.
+
+---
+
+# 9. INTERACTIVE FLOOR PLAN
+
+Create an attractive floor-plan section.
+
+Title:
+
+"Designed Around
+The Way You Live."
+
+Display a stylized interactive floor plan.
+
+Rooms should be clickable.
+
+When a room is clicked:
+
+* highlight that room
+* show room name
+* show area
+* show description
+
+Example:
+
+MASTER SUITE
+620 sq.ft.
+Private balcony, walk-in wardrobe, and panoramic city views.
+
+Use subtle animations.
+
+---
+
+# 10. PROPERTY INVESTMENT CALCULATOR
+
+Create a functional luxury property investment calculator.
+
+Inputs:
+
+Property Price
+Down Payment
+Loan Amount
+Interest Rate
+Loan Tenure
+Expected Annual Appreciation
+
+Calculate dynamically:
+
+Estimated Monthly EMI
+Annual Appreciation
+5-Year Estimated Value
+10-Year Estimated Value
+Estimated ROI
+
+Present results beautifully using animated numbers.
+
+This section should actually work.
+
+---
+
+# 11. THE VANTAGE EXPERIENCE
+
+Create a section with four premium service cards:
+
+01
+PRIVATE VIEWINGS
+
+02
+PROPERTY ADVISORY
+
+03
+INVESTMENT STRATEGY
+
+04
+GLOBAL RELOCATION
+
+Each card should have a minimal animated icon.
+
+On hover:
+
+* icon animates
+* card expands slightly
+* description becomes visible
+* arrow moves
+
+---
+
+# 12. LOCATION EXPERIENCE
+
+Create an elegant Bengaluru-focused location section.
+
+Title:
+
+"Live Where
+Everything Connects."
+
+Show a stylized interactive map.
+
+Highlight:
+
+Indiranagar
+Koramangala
+Whitefield
+Hebbal
+Jayanagar
+
+When clicking a location:
+
+* highlight it
+* show number of available properties
+* show average property value
+* show nearby lifestyle highlights
+
+Example:
+
+INDIRANAGAR
+
+24 Properties
+
+From ₹3.2 Cr
+
+8 min → 100 Feet Road
+12 min → CBD
+35 min → Airport
+
+The map can be a visually designed mock map if a real map API isn't available.
+
+---
+
+# 13. LIFESTYLE SECTION
+
+Create a horizontal scrolling lifestyle gallery.
+
+Categories:
+
+ARCHITECTURE
+INTERIORS
+CITY LIFE
+PRIVATE SPACES
+NIGHT VIEW
+
+Use large editorial images.
+
+As the user scrolls horizontally, images should move smoothly.
+
+Add subtle parallax effects.
+
+---
+
+# 14. TESTIMONIALS
+
+Create a sophisticated testimonial section.
+
+Title:
+
+"Trusted By Those
+Who Expect More."
+
+Add 3 testimonials.
+
+Example:
+
+"The team understood exactly what we were looking for. The entire process felt less like buying a property and more like acquiring a piece of architecture."
+
+— ARJUN MEHTA
+Private Investor
+
+Use elegant typography and subtle transitions.
+
+---
+
+# 15. STATISTICS SECTION
+
+Create an impressive numbers section:
+
+12+
+YEARS OF EXPERIENCE
+
+₹850Cr+
+PROPERTY VALUE SOLD
+
+240+
+PRIVATE TRANSACTIONS
+
+18
+GLOBAL DESTINATIONS
+
+Numbers should animate upward when the section enters the viewport.
+
+---
+
+# 16. ABOUT VANTAGE
+
+Create a minimal editorial section.
+
+Heading:
+
+"We Don't Sell
+Square Feet."
+
+Supporting text:
+
+"We curate spaces that become part of people's stories — residences defined by architecture, location, craftsmanship, and long-term value."
+
+Add an architectural image.
+
+Add:
+
+"Discover Our Story →"
+
+---
+
+# 17. CONTACT / PRIVATE VIEWING
+
+Create a premium contact section.
+
+Heading:
+
+"Your Next Address
+Could Be Extraordinary."
+
+Form fields:
+
+Full Name
+Email
+Phone
+Preferred Location
+Property Type
+Budget
+
+Button:
+
+"Request Private Viewing →"
+
+Add a secondary contact option:
+
+"Speak With A Property Advisor"
+
+Form should have validation.
+
+Show a beautiful success state after submission.
+
+---
+
+# 18. FOOTER
+
+Create a premium footer.
+
+VANTAGE
+
+Property, From A Higher Perspective.
+
+Columns:
+
+EXPLORE
+Properties
+Collections
+Locations
+Investment
+
+COMPANY
+About
+Our Story
+Careers
+Contact
+
+CONNECT
+Instagram
+LinkedIn
+WhatsApp
+
+Bottom:
+
+© 2026 VANTAGE REAL ESTATE
+
+Privacy
+Terms
+
+Add a huge background text:
+
+VANTAGE
+
+with extremely subtle opacity.
+
+---
+
+# 19. ANIMATION SYSTEM
+
+Animations are extremely important.
+
+Use smooth modern animations throughout the website.
+
+Implement:
+
+* Scroll reveal
+* Fade-up animations
+* Image zoom
+* Parallax
+* Text reveal
+* Number counters
+* Card hover animations
+* Button hover animations
+* Smooth page transitions
+* Navbar transformation on scroll
+* Horizontal gallery movement
+* Image masking/reveal animations
+* Cursor interactions where appropriate
+
+Use animation libraries if useful, such as:
+
+GSAP
+Framer Motion
+Lenis
+
+But don't add unnecessary dependencies.
+
+Animations must remain performant.
+
+Respect:
+
+prefers-reduced-motion
+
+for accessibility.
+
+---
+
+# 20. CUSTOM CURSOR
+
+On desktop, create a subtle custom cursor.
+
+Normal:
+small circular cursor.
+
+Hovering interactive elements:
+cursor expands and displays:
+
+VIEW
+→
+
+Keep it elegant.
+
+Disable custom cursor on mobile/tablet.
+
+---
+
+# 21. MICRO INTERACTIONS
+
+Add premium micro-interactions:
+
+Buttons:
+arrow moves on hover.
+
+Images:
+subtle zoom.
+
+Links:
+animated underline.
+
+Cards:
+small elevation.
+
+Form inputs:
+animated focus border.
+
+Navbar:
+smooth background transition.
+
+Loading:
+minimal VANTAGE logo reveal.
+
+---
+
+# 22. RESPONSIVE DESIGN
+
+The website MUST be fully responsive.
+
+Desktop:
+cinematic editorial layout.
+
+Tablet:
+simplified grid.
+
+Mobile:
+premium mobile-first layout.
+
+On mobile:
+
+* hamburger menu
+* stacked property cards
+* horizontal galleries become swipeable
+* floor plan remains usable
+* calculator becomes vertical
+* buttons become full width
+* animations remain smooth but lighter
+
+Do NOT simply shrink the desktop design.
+
+Design the mobile experience properly.
+
+---
+
+# 23. PERFORMANCE
+
+Optimize the website heavily.
+
+Use:
+
+* lazy-loaded images
+* optimized image sizing
+* responsive images
+* code splitting where useful
+* lightweight animations
+* minimal unnecessary dependencies
+
+Avoid huge videos if they negatively affect performance.
+
+Use high-quality remote placeholder imagery if necessary.
+
+---
+
+# 24. ACCESSIBILITY
+
+Include:
+
+* semantic HTML
+* proper heading hierarchy
+* keyboard navigation
+* visible focus states
+* accessible buttons
+* alt text
+* sufficient contrast
+* reduced-motion support
+
+---
+
+# 25. TECH STACK
+
+Use:
+
+React
+TypeScript
+Vite
+Tailwind CSS
+
+Use Lucide icons.
+
+Use Framer Motion or GSAP for animations.
+
+Use reusable components.
+
+Organize the project cleanly.
+
+Example:
+
+components/
+Navbar
+Hero
+PropertyCard
+PropertyGrid
+FilterBar
+Showcase
+FloorPlan
+Calculator
+Services
+LocationMap
+Testimonials
+Contact
+Footer
+
+---
+
+# 26. IMPORTANT — QUALITY BAR
+
+The final result must NOT look AI-generated or like a basic template.
+
+Avoid:
+
+❌ Generic gradients
+❌ Excessive rounded cards
+❌ Huge unnecessary text
+❌ Random animations
+❌ Emoji-heavy UI
+❌ Stock-dashboard appearance
+❌ Default Tailwind styling
+❌ Basic navbar
+❌ Basic cards
+❌ Poor spacing
+❌ Placeholder-looking components
+
+Instead aim for:
+
+✅ Architectural magazine aesthetic
+✅ Luxury editorial design
+✅ Cinematic photography
+✅ Sophisticated typography
+✅ Strong whitespace
+✅ Smooth transitions
+✅ Premium micro-interactions
+✅ Excellent visual hierarchy
+✅ Realistic property content
+✅ High-end agency feel
+
+The website should look like something a serious luxury real-estate company could actually launch.
+
+---
+
+# 27. FINAL REQUIREMENT
+
+Build the COMPLETE working website.
+
+Do not only create the homepage.
+
+All major interactions should work:
+
+* property filtering
+* property cards
+* navigation
+* floor-plan interaction
+* investment calculator
+* location interaction
+* contact form validation
+* mobile navigation
+* animations
+* scroll behavior
+
+Use realistic content and imagery.
+
+Make every section feel intentionally designed.
+
+Before finishing, inspect the entire website for:
+
+* broken layouts
+* overflow
+* missing images
+* console errors
+* non-functional buttons
+* mobile responsiveness
+* animation glitches
+* inconsistent spacing
+
+Fix all issues.
+
+The final result should feel like a **premium ₹10–20 lakh agency website**, suitable for presenting to a real client as a freelancing portfolio project.
+
+Build it with the mindset:
+
+**"This website needs to make a client stop scrolling."**
